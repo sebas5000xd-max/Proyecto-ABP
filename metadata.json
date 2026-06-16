@@ -1,0 +1,6 @@
+{
+  "name": "Siembra y Clima de Plantas Medicinales",
+  "description": "Planificador inteligente de siembra para plantas medicinales basado en condiciones de clima, fases lunares y consejos botánicos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
